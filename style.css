@@ -1,0 +1,570 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #fcfaf5;
+    color: #222222;
+    line-height: 1.5;
+    overflow-x: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    width: 100%;
+    background-color: #14452f;
+    border-bottom: 4px solid #d4af37;
+    padding: 14px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.wrap {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    flex: 1;
+}
+
+.ust-bar {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.marka {
+    text-decoration: none;
+}
+
+.marka h1 {
+    color: #ffffff;
+    font-size: 24px;
+    letter-spacing: 1px;
+}
+
+.marka h1 span {
+    color: #d4af37;
+}
+
+.marka small {
+    display: block;
+    color: #d8e2dc;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+}
+
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+}
+
+.menu a {
+    text-decoration: none;
+    background-color: transparent;
+    color: #ffffff;
+    border: 1px solid rgba(212, 175, 55, 0.45);
+    padding: 8px 14px;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.menu a:hover,
+.menu a.aktif {
+    background-color: #d4af37;
+    color: #14452f;
+    border-color: #d4af37;
+}
+
+.sepet-ac-btn {
+    background-color: #d4af37;
+    color: #14452f;
+    border: 2px solid #ffffff;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.afis {
+    width: 100%;
+    background-color: #14452f;
+    color: #ffffff;
+    text-align: center;
+    padding: 45px 20px;
+    border-bottom: 4px solid #d4af37;
+}
+
+.afis h2 {
+    color: #d4af37;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.afis p {
+    max-width: 620px;
+    margin: 0 auto 20px auto;
+    font-size: 15px;
+}
+
+.altin-buton {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #d4af37;
+    color: #14452f;
+    border: none;
+    padding: 11px 24px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.baslik-alani {
+    width: 100%;
+    text-align: center;
+}
+
+.bolum-baslik {
+    text-align: center;
+    color: #14452f;
+    font-size: 26px;
+    margin: 28px 0 22px 0;
+    padding-bottom: 8px;
+    border-bottom: 3px solid #d4af37;
+    display: inline-block;
+}
+
+.uc-kutu {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 35px;
+}
+
+.product-card,
+.kutu {
+    width: calc(33.333% - 14px);
+    background-color: #ffffff;
+    border: 1px solid #dfd5be;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.06);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.kart-link {
+    text-decoration: none;
+    color: inherit;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.product-img,
+.foto-alani {
+    width: 100%;
+    height: 260px;
+    background-color: #14452f;
+    border-bottom: 2px solid #d4af37;
+    overflow: hidden;
+}
+
+.product-img img,
+.foto-alani img {
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    object-fit: cover;
+    display: block;
+}
+.product-info,
+.kutu-icerik {
+    padding: 14px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.product-info h3,
+.kutu-icerik h3 {
+    color: #14452f;
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.desc,
+.kutu-icerik p {
+    color: #555555;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.price,
+.fiyat {
+    display: inline-block;
+    background-color: #f6efe0;
+    color: #14452f;
+    border: 1px solid #d4af37;
+    padding: 4px 14px;
+    border-radius: 16px;
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.siparis-satir {
+    display: flex;
+    gap: 6px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 4px;
+    padding-top: 10px;
+    border-top: 1px dashed #e2d8c3;
+}
+
+.gramaj-input {
+    width: 82px;
+    padding: 7px 6px;
+    border: 1px solid #14452f;
+    border-radius: 5px;
+    background-color: #fcfaf5;
+    color: #14452f;
+    font-weight: bold;
+    font-size: 13px;
+    text-align: center;
+}
+
+.gr-etiket {
+    font-size: 13px;
+    font-weight: bold;
+    color: #14452f;
+    margin-right: 2px;
+}
+
+.sepete-ekle-btn {
+    background-color: #14452f;
+    color: #d4af37;
+    border: 1px solid #14452f;
+    padding: 7px 13px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.sepete-ekle-btn:hover {
+    background-color: #d4af37;
+    color: #14452f;
+}
+
+.sepet-arka {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 999;
+}
+
+.sepet-panel {
+    display: none;
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 390px;
+    max-width: 95%;
+    height: 100%;
+    background-color: #fcfaf5;
+    border-left: 4px solid #d4af37;
+    z-index: 1000;
+    flex-direction: column;
+    box-shadow: -5px 0 20px rgba(0, 0, 0, 0.25);
+}
+
+.sepet-baslik {
+    background-color: #14452f;
+    color: #d4af37;
+    padding: 14px 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #d4af37;
+}
+
+.sepet-kapat {
+    background: none;
+    border: 1px solid #d4af37;
+    color: #ffffff;
+    padding: 4px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.sepet-liste {
+    flex: 1;
+    overflow-y: auto;
+    padding: 14px 18px;
+}
+
+.sepet-oge {
+    background: #ffffff;
+    border: 1px solid #dfd5be;
+    border-radius: 6px;
+    padding: 9px 11px;
+    margin-bottom: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.sepet-oge-bilgi strong {
+    display: block;
+    color: #14452f;
+    font-size: 13.5px;
+}
+
+.sepet-oge-bilgi small {
+    color: #666666;
+    font-size: 12px;
+}
+
+.sepet-sil {
+    background-color: #b83227;
+    color: #ffffff;
+    border: none;
+    padding: 5px 9px;
+    border-radius: 4px;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.sepet-alt {
+    background-color: #f3ece0;
+    padding: 12px 18px 16px;
+    border-top: 2px solid #d4af37;
+    max-height: 65vh;
+    overflow-y: auto;
+}
+
+.toplam-satir {
+    display: flex;
+    justify-content: space-between;
+    font-size: 17px;
+    font-weight: bold;
+    color: #14452f;
+    margin-bottom: 10px;
+}
+
+.odeme-secenekleri {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+.odeme-sec-btn {
+    flex: 1;
+    padding: 8px 10px;
+    border: 1px solid #14452f;
+    border-radius: 5px;
+    background-color: #ffffff;
+    color: #14452f;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.odeme-sec-btn.secili {
+    background-color: #14452f;
+    color: #d4af37;
+}
+
+.odeme-form-kutu {
+    background-color: #ffffff;
+    border: 1px solid #dfd5be;
+    border-radius: 6px;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.form-satir {
+    margin-bottom: 8px;
+}
+
+.form-satir:last-child {
+    margin-bottom: 0;
+}
+
+.form-satir label {
+    display: block;
+    font-size: 11.5px;
+    font-weight: bold;
+    color: #14452f;
+    margin-bottom: 3px;
+}
+
+.form-satir input,
+.form-satir textarea {
+    width: 100%;
+    padding: 6px 8px;
+    border: 1px solid #c9bea6;
+    border-radius: 4px;
+    font-size: 12.5px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #222222;
+    background-color: #fcfaf5;
+}
+
+.form-satir textarea {
+    resize: none;
+    height: 46px;
+}
+
+.iki-alan {
+    display: flex;
+    gap: 8px;
+}
+
+.iki-alan .form-satir {
+    flex: 1;
+}
+
+.sepet-onay-btn {
+    width: 100%;
+    background-color: #14452f;
+    color: #d4af37;
+    border: none;
+    padding: 11px;
+    font-size: 15px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-bottom: 7px;
+}
+
+.sepet-bosalt-btn {
+    width: 100%;
+    background-color: transparent;
+    color: #666666;
+    border: 1px solid #bbb;
+    padding: 6px;
+    font-size: 12.5px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.bildirim {
+    display: none;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #14452f;
+    color: #d4af37;
+    border: 2px solid #d4af37;
+    padding: 12px 20px;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 14px;
+    z-index: 1100;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.hakkimizda-kutu {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    background-color: #ffffff;
+    border: 1px solid #dfd5be;
+    border-radius: 8px;
+    padding: 24px;
+    margin-bottom: 35px;
+    align-items: center;
+}
+
+.hakkimizda-foto {
+    width: 48%;
+    height: 360px;
+    background-color: #14452f;
+    border: 2px solid #d4af37;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.hakkimizda-foto img {
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    object-fit: cover;
+    display: block;
+}
+.hakkimizda-yazi {
+    width: 50%;
+}
+
+.hakkimizda-yazi h3 {
+    color: #14452f;
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.hakkimizda-yazi p {
+    margin-bottom: 10px;
+    color: #444444;
+    font-size: 14px;
+}
+
+footer {
+    width: 100%;
+    background-color: #14452f;
+    color: #d8e2dc;
+    text-align: center;
+    padding: 15px;
+    border-top: 3px solid #d4af37;
+    font-size: 13px;
+    margin-top: auto;
+}
+
+@media (max-width: 850px) {
+    .product-card,
+    .kutu {
+        width: calc(50% - 10px);
+    }
+    .hakkimizda-foto,
+    .hakkimizda-yazi {
+        width: 100%;
+    }
+}
+
+@media (max-width: 560px) {
+    .product-card,
+    .kutu {
+        width: 100%;
+    }
+}

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Durak Tatlı | Hakkımızda</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="ust-bar">
+            <a href="index.html" class="marka">
+                <h1>DURAK <span>TATLI</span></h1>
+                <small>GELENEKSEL ANTEP LEZZETLERİ</small>
+            </a>
+            <nav class="menu">
+                <a href="index.html">Ana Sayfa</a>
+                <a href="baklavalar.html">Baklavalar</a>
+                <a href="kadayiflar.html">Kadayıflar</a>
+                <a href="kurabiyeler.html">Kurabiyeler</a>
+                <a href="hakkimizda.html" class="aktif">Hakkımızda</a>
+                <button type="button" class="sepet-ac-btn" onclick="sepetAc()">Sepetim (<span id="sepet-sayac">0</span>)</button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="wrap">
+        <div class="baslik-alani">
+            <h2 class="bolum-baslik">Hakkımızda</h2>
+        </div>
+
+        <div class="hakkimizda-kutu">
+            <div class="hakkimizda-foto">
+                <img src="hakkimizda.jpg" alt="Durak Tatlı">
+            </div>
+            <div class="hakkimizda-yazi">
+                <h3>Kuşaktan Kuşağa Aktarılan Ustalık</h3>
+                <p>Durak Tatlı olarak, geleneksel Türk tatlı kültürünü en saf ve doğal haliyle yaşatıyoruz. Üretimimizde birinci sınıf boz Antep fıstığı, doğal sade yağ ve günlük açılan yufkalar kullanıyoruz.</p>
+                <p>Her gün taze hazırlanan baklava, kadayıf ve kurabiye çeşitlerimizi özenle sunuyoruz.</p>
+                <p><strong>Adres:</strong> Merkez Mahallesi, Tatlıcılar Caddesi No: 24</p>
+                <p><strong>Telefon:</strong> 0 (342) 000 00 00</p>
+                <p><strong>Çalışma Saatleri:</strong> Her gün 08:00 - 23:00</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- SEPET PANELİ -->
+    <div id="sepet-arka" class="sepet-arka" onclick="sepetKapat()"></div>
+    <div id="sepet-panel" class="sepet-panel">
+        <div class="sepet-baslik">
+            <h3>Sepetim</h3>
+            <button type="button" class="sepet-kapat" onclick="sepetKapat()">Kapat X</button>
+        </div>
+        <div id="sepet-liste" class="sepet-liste"></div>
+        <div class="sepet-alt">
+            <div class="toplam-satir">
+                <span>Toplam Tutar:</span>
+                <span id="sepet-toplam">0,00 ₺</span>
+            </div>
+            <div class="odeme-secenekleri">
+                <button type="button" id="btn-kapida" class="odeme-sec-btn secili" onclick="odemeSec('kapida')">Kapıda Ödeme</button>
+                <button type="button" id="btn-kart" class="odeme-sec-btn" onclick="odemeSec('kart')">Kredi Kartı</button>
+            </div>
+            <div id="form-kapida" class="odeme-form-kutu">
+                <div class="iki-alan">
+                    <div class="form-satir">
+                        <label for="kapida-ad">Ad Soyad</label>
+                        <input type="text" id="kapida-ad" placeholder="Adınız Soyadınız">
+                    </div>
+                    <div class="form-satir">
+                        <label for="kapida-tel">Telefon</label>
+                        <input type="tel" id="kapida-tel" placeholder="05XX XXX XX XX">
+                    </div>
+                </div>
+                <div class="form-satir">
+                    <label for="kapida-adres">Teslimat Adresi</label>
+                    <textarea id="kapida-adres" placeholder="Mahalle, sokak, bina ve daire no..."></textarea>
+                </div>
+            </div>
+            <div id="form-kart" class="odeme-form-kutu" style="display:none;">
+                <div class="form-satir">
+                    <label for="kart-isim">Kart Üzerindeki İsim</label>
+                    <input type="text" id="kart-isim" placeholder="AD SOYAD">
+                </div>
+                <div class="form-satir">
+                    <label for="kart-no">Kart Numarası</label>
+                    <input type="text" id="kart-no" maxlength="19" placeholder="0000 0000 0000 0000" oninput="kartNoFormat(this)">
+                </div>
+                <div class="iki-alan">
+                    <div class="form-satir">
+                        <label for="kart-skt">Son Kullanma (AA/YY)</label>
+                        <input type="text" id="kart-skt" maxlength="5" placeholder="AA/YY">
+                    </div>
+                    <div class="form-satir">
+                        <label for="kart-cvv">Güvenlik Kodu (CVV)</label>
+                        <input type="text" id="kart-cvv" maxlength="4" placeholder="123">
+                    </div>
+                </div>
+                <div class="form-satir">
+                    <label for="kart-adres">Teslimat Adresi</label>
+                    <textarea id="kart-adres" placeholder="Mahalle, sokak, bina ve daire no..."></textarea>
+                </div>
+            </div>
+            <button type="button" class="sepet-onay-btn" onclick="siparisOnayla()">Siparişi Onayla</button>
+            <button type="button" class="sepet-bosalt-btn" onclick="sepetiBosalt()">Sepeti Temizle</button>
+        </div>
+    </div>
+
+    <div id="bildirim" class="bildirim"></div>
+
+    <footer>
+        &copy; 2026 Durak Tatlı - Tüm Hakları Saklıdır.
+    </footer>
+
+    <script src="sepet.js"></script>
+</body>
+</html>

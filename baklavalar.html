@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Durak Tatlı | Baklavalar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="ust-bar">
+            <a href="index.html" class="marka">
+                <h1>DURAK <span>TATLI</span></h1>
+                <small>GELENEKSEL ANTEP LEZZETLERİ</small>
+            </a>
+            <nav class="menu">
+                <a href="index.html">Ana Sayfa</a>
+                <a href="baklavalar.html" class="aktif">Baklavalar</a>
+                <a href="kadayiflar.html">Kadayıflar</a>
+                <a href="kurabiyeler.html">Kurabiyeler</a>
+                <a href="hakkimizda.html">Hakkımızda</a>
+                <button type="button" class="sepet-ac-btn" onclick="sepetAc()">Sepetim (<span id="sepet-sayac">0</span>)</button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="wrap">
+        <div class="baslik-alani">
+            <h2 class="bolum-baslik">Baklava Çeşitlerimiz</h2>
+        </div>
+
+        <div class="uc-kutu">
+            <div class="product-card">
+                <div class="product-img">
+                    <img src="klasik-baklava.jpg" alt="Fıstıklı Klasik Baklava">
+                </div>
+                <div class="product-info">
+                    <div>
+                        <h3>Fıstıklı Klasik Baklava</h3>
+                        <p class="desc">40 kat ince yufka ve bol boz Antep fıstığı.</p>
+                        <span class="price">950,00 ₺ / Kg</span>
+                    </div>
+                    <div class="siparis-satir">
+                        <input type="number" class="gramaj-input" id="g-b1" value="500" min="50" step="50">
+                        <span class="gr-etiket">gr</span>
+                        <button type="button" class="sepete-ekle-btn" onclick="sepeteEkle('Fıstıklı Klasik Baklava', 950, 'g-b1')">Sepete Ekle</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-img">
+                    <img src="midye-baklava.jpg" alt="Midye Baklava">
+                </div>
+                <div class="product-info">
+                    <div>
+                        <h3>Midye Baklava</h3>
+                        <p class="desc">Yoğun fıstık dolgulu özel kesim baklava.</p>
+                        <span class="price">1.100,00 ₺ / Kg</span>
+                    </div>
+                    <div class="siparis-satir">
+                        <input type="number" class="gramaj-input" id="g-b2" value="500" min="50" step="50">
+                        <span class="gr-etiket">gr</span>
+                        <button type="button" class="sepete-ekle-btn" onclick="sepeteEkle('Özel Kare Baklava', 1100, 'g-b2')">Sepete Ekle</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-img">
+                    <img src="kaymakli-sobiyet.jpg" alt="Kaymaklı Şöbiyet">
+                </div>
+                <div class="product-info">
+                    <div>
+                        <h3>Kaymaklı Şöbiyet</h3>
+                        <p class="desc">Taze süt kaymağı ve Antep fıstığı uyumu.</p>
+                        <span class="price">1.050,00 ₺ / Kg</span>
+                    </div>
+                    <div class="siparis-satir">
+                        <input type="number" class="gramaj-input" id="g-b3" value="500" min="50" step="50">
+                        <span class="gr-etiket">gr</span>
+                        <button type="button" class="sepete-ekle-btn" onclick="sepeteEkle('Kaymaklı Şöbiyet', 1050, 'g-b3')">Sepete Ekle</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-img">
+                    <img src="havuc-dilimi.jpg" alt="Havuç Dilimi">
+                </div>
+                <div class="product-info">
+                    <div>
+                        <h3>Havuç Dilimi</h3>
+                        <p class="desc">Geniş dilimlenmiş klasik Antep lezzeti.</p>
+                        <span class="price">1.000,00 ₺ / Kg</span>
+                    </div>
+                    <div class="siparis-satir">
+                        <input type="number" class="gramaj-input" id="g-b4" value="500" min="50" step="50">
+                        <span class="gr-etiket">gr</span>
+                        <button type="button" class="sepete-ekle-btn" onclick="sepeteEkle('Havuç Dilimi', 1000, 'g-b4')">Sepete Ekle</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-img">
+                    <img src="fistikli-sarma.jpg" alt="Fıstıklı Sarma (Dolama)">
+                </div>
+                <div class="product-info">
+                    <div>
+                        <h3>Fıstıklı Sarma (Dolama)</h3>
+                        <p class="desc">Tek kat yufka içerisinde saf fıstık ezmesi.</p>
+                        <span class="price">1.250,00 ₺ / Kg</span>
+                    </div>
+                    <div class="siparis-satir">
+                        <input type="number" class="gramaj-input" id="g-b5" value="500" min="50" step="50">
+                        <span class="gr-etiket">gr</span>
+                        <button type="button" class="sepete-ekle-btn" onclick="sepeteEkle('Fıstıklı Sarma (Dolama)', 1250, 'g-b5')">Sepete Ekle</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-img">
+                    <img src="cevizli-baklava.jpg" alt="Cevizli Ev Baklavası">
+                </div>
+                <div class="product-info">
+                    <div>
+                        <h3>Cevizli Ev Baklavası</h3>
+                        <p class="desc">Yerli ceviz içi ile geleneksel tarif.</p>
+                        <span class="price">750,00 ₺ / Kg</span>
+                    </div>
+                    <div class="siparis-satir">
+                        <input type="number" class="gramaj-input" id="g-b6" value="500" min="50" step="50">
+                        <span class="gr-etiket">gr</span>
+                        <button type="button" class="sepete-ekle-btn" onclick="sepeteEkle('Cevizli Ev Baklavası', 750, 'g-b6')">Sepete Ekle</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- SEPET PANELİ -->
+    <div id="sepet-arka" class="sepet-arka" onclick="sepetKapat()"></div>
+    <div id="sepet-panel" class="sepet-panel">
+        <div class="sepet-baslik">
+            <h3>Sepetim</h3>
+            <button type="button" class="sepet-kapat" onclick="sepetKapat()">Kapat X</button>
+        </div>
+        <div id="sepet-liste" class="sepet-liste"></div>
+        <div class="sepet-alt">
+            <div class="toplam-satir">
+                <span>Toplam Tutar:</span>
+                <span id="sepet-toplam">0,00 ₺</span>
+            </div>
+            <div class="odeme-secenekleri">
+                <button type="button" id="btn-kapida" class="odeme-sec-btn secili" onclick="odemeSec('kapida')">Kapıda Ödeme</button>
+                <button type="button" id="btn-kart" class="odeme-sec-btn" onclick="odemeSec('kart')">Kredi Kartı</button>
+            </div>
+            <div id="form-kapida" class="odeme-form-kutu">
+                <div class="iki-alan">
+                    <div class="form-satir">
+                        <label for="kapida-ad">Ad Soyad</label>
+                        <input type="text" id="kapida-ad" placeholder="Adınız Soyadınız">
+                    </div>
+                    <div class="form-satir">
+                        <label for="kapida-tel">Telefon</label>
+                        <input type="tel" id="kapida-tel" placeholder="05XX XXX XX XX">
+                    </div>
+                </div>
+                <div class="form-satir">
+                    <label for="kapida-adres">Teslimat Adresi</label>
+                    <textarea id="kapida-adres" placeholder="Mahalle, sokak, bina ve daire no..."></textarea>
+                </div>
+            </div>
+            <div id="form-kart" class="odeme-form-kutu" style="display:none;">
+                <div class="form-satir">
+                    <label for="kart-isim">Kart Üzerindeki İsim</label>
+                    <input type="text" id="kart-isim" placeholder="AD SOYAD">
+                </div>
+                <div class="form-satir">
+                    <label for="kart-no">Kart Numarası</label>
+                    <input type="text" id="kart-no" maxlength="19" placeholder="0000 0000 0000 0000" oninput="kartNoFormat(this)">
+                </div>
+                <div class="iki-alan">
+                    <div class="form-satir">
+                        <label for="kart-skt">Son Kullanma (AA/YY)</label>
+                        <input type="text" id="kart-skt" maxlength="5" placeholder="AA/YY">
+                    </div>
+                    <div class="form-satir">
+                        <label for="kart-cvv">Güvenlik Kodu (CVV)</label>
+                        <input type="text" id="kart-cvv" maxlength="4" placeholder="123">
+                    </div>
+                </div>
+                <div class="form-satir">
+                    <label for="kart-adres">Teslimat Adresi</label>
+                    <textarea id="kart-adres" placeholder="Mahalle, sokak, bina ve daire no..."></textarea>
+                </div>
+            </div>
+            <button type="button" class="sepet-onay-btn" onclick="siparisOnayla()">Siparişi Onayla</button>
+            <button type="button" class="sepet-bosalt-btn" onclick="sepetiBosalt()">Sepeti Temizle</button>
+        </div>
+    </div>
+
+    <div id="bildirim" class="bildirim"></div>
+
+    <footer>
+        &copy; 2026 Durak Tatlı - Tüm Hakları Saklıdır.
+    </footer>
+
+    <script src="sepet.js"></script>
+</body>
+</html>
